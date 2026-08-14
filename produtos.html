@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Card Hub - Produtos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body class="page-produtos">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+            <h2>Card <span>Hub</span></h2>
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-table-columns"></i>
+                Dashboard
+            </a>
+
+            <a href="produtos.html">
+                <i class="fa-solid fa-cube"></i>
+                Produtos
+            </a>
+
+            <a href="transacoes.html">
+                <i class="fa-solid fa-right-left"></i>
+                Transações
+            </a>
+
+            <a href="relatorios.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Relatórios
+            </a>
+
+            <a href="beneficios.html">
+                <i class="fa-solid fa-gift"></i>
+                Benefícios
+            </a>
+
+            <a href="parceiros.html">
+                <i class="fa-solid fa-users"></i>
+                Parceiros
+            </a>
+
+            <a href="configuracoes.html">
+                <i class="fa-solid fa-gear"></i>
+                Configurações
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="content">
+
+        <header>
+
+            <div>
+
+                <h1>Produtos</h1>
+
+                <p>
+                    Gerencie todos os produtos cadastrados.
+                </p>
+
+            </div>
+
+        </header>
+
+        <section class="toolbar">
+
+            <input
+                type="text"
+                id="pesquisa"
+                placeholder="Pesquisar produto...">
+
+            <select id="categoria">
+
+                <option value="Todos">Todas Categorias</option>
+
+                <option value="Bebidas">Bebidas</option>
+
+                <option value="Doces e Chocolates">Doces e Chocolates</option>
+
+                <option value="Sobremesas">Sobremesas</option>
+
+                <option value="Snacks">Snacks</option>
+
+            </select>
+
+            <button id="novoProduto">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Novo Produto
+
+            </button>
+
+        </section>
+
+        <section class="table-area">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Imagem</th>
+
+                        <th>Produto</th>
+
+                        <th>Descrição</th>
+
+                        <th>Categoria</th>
+
+                        <th>Preço</th>
+
+                        <th>Status</th>
+
+                        <th>Ações</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="listaProdutos">
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/E60023/FFFFFF?text=Coca"
+                                alt="Coca-Cola">
+                        </td>
+                        <td>Coca-Cola 350ml</td>
+                        <td>Refrigerante clássico, gelado e refrescante, lata de 350ml.</td>
+                        <td>Bebidas</td>
+                        <td>R$ 6,50</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/4B2E1E/FFFFFF?text=Choc"
+                                alt="Chocolate ao Leite">
+                        </td>
+                        <td>Chocolate ao Leite 90g</td>
+                        <td>Barra de chocolate ao leite, cremoso e adocicado.</td>
+                        <td>Doces e Chocolates</td>
+                        <td>R$ 8,90</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/FFB6C1/000000?text=Sorv"
+                                alt="Sorvete de Morango">
+                        </td>
+                        <td>Sorvete de Morango 500ml</td>
+                        <td>Sobremesa gelada cremosa com pedaços de morango.</td>
+                        <td>Sobremesas</td>
+                        <td>R$ 15,00</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/FF7A00/FFFFFF?text=Suco"
+                                alt="Suco de Laranja">
+                        </td>
+                        <td>Suco de Laranja Natural 1L</td>
+                        <td>Bebida refrescante feita com laranjas selecionadas, sem conservantes.</td>
+                        <td>Bebidas</td>
+                        <td>R$ 9,50</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/8B5A2B/FFFFFF?text=Bolo"
+                                alt="Bolo de Chocolate">
+                        </td>
+                        <td>Bolo de Chocolate Fatia</td>
+                        <td>Fatia de bolo macio com cobertura cremosa de chocolate.</td>
+                        <td>Sobremesas</td>
+                        <td>R$ 12,00</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/1E90FF/FFFFFF?text=Agua"
+                                alt="Água com Gás">
+                        </td>
+                        <td>Água com Gás 500ml</td>
+                        <td>Bebida refrescante gaseificada, ideal para hidratação leve.</td>
+                        <td>Bebidas</td>
+                        <td>R$ 4,00</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/D2691E/FFFFFF?text=Bisc"
+                                alt="Biscoito Recheado">
+                        </td>
+                        <td>Biscoito Recheado de Chocolate</td>
+                        <td>Pacote de biscoitos crocantes com recheio doce de chocolate.</td>
+                        <td>Snacks</td>
+                        <td>R$ 5,50</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/FFD700/000000?text=Pipoca"
+                                alt="Pipoca Doce">
+                        </td>
+                        <td>Pipoca Doce 100g</td>
+                        <td>Snack crocante e adocicado, perfeito para o lanche da tarde.</td>
+                        <td>Snacks</td>
+                        <td>R$ 6,00</td>
+                        <td>
+                            <span class="status inativo">Inativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/6B4226/FFFFFF?text=Trufa"
+                                alt="Trufa de Chocolate">
+                        </td>
+                        <td>Trufa de Chocolate Belga</td>
+                        <td>Doce artesanal com recheio cremoso e cobertura de cacau nobre.</td>
+                        <td>Doces e Chocolates</td>
+                        <td>R$ 10,00</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img
+                                src="https://placehold.co/64x64/32CD32/FFFFFF?text=Ref"
+                                alt="Refresco de Limão">
+                        </td>
+                        <td>Refresco de Limão Gelado</td>
+                        <td>Bebida refrescante e cítrica, servida bem gelada.</td>
+                        <td>Bebidas</td>
+                        <td>R$ 7,00</td>
+                        <td>
+                            <span class="status ativo">Ativo</span>
+                        </td>
+                        <td>
+                            <button class="acao visualizar"><i class="fa-solid fa-eye"></i></button>
+                            <button class="acao editar"><i class="fa-solid fa-pen"></i></button>
+                            <button class="acao excluir"><i class="fa-solid fa-trash"></i></button>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section class="pagination">
+
+            <button>
+                <i class="fa-solid fa-angle-left"></i>
+            </button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <button>4</button>
+
+            <button>
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <div id="reactPesquisa"></div>
+
+    <script type="text/babel" src="react.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
